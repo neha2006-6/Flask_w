@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0D1B2A, #1B263B);
+    color: #E0E1DD;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 40px;
+}
+
+.container {
+    background-color: #1B263B;
+    width: 90%;
+    max-width: 700px;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 0 25px rgba(244, 170, 185, 0.2);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #F4AAB9;
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+.question {
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color: #243447;
+    border-radius: 10px;
+    transition: background 0.3s ease;
+}
+
+.question:hover {
+    background-color: #2e3e52;
+}
+
+.question p {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #F4AAB9;
+}
+
+label {
+    display: block;
+    margin: 6px 0;
+    font-size: 16px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+input[type="radio"] {
+    margin-right: 10px;
+    accent-color: #F4AAB9;
+}
+
+button {
+    display: block;
+    margin: 30px auto 10px;
+    padding: 14px 30px;
+    background: linear-gradient(135deg, #F4AAB9, #f78ca2);
+    border: none;
+    border-radius: 8px;
+    color: #1B263B;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 12px #F4AAB9;
+}
+
+a {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #F4AAB9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
